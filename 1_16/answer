@@ -1,0 +1,7 @@
+Live Application: https://imhoteb.onrender.com/
+
+Deployment Process:
+1. Cloned the application repository and created a Dockerfile in the project root directory.
+2. Built a Docker image using the official Python base image and configured Gunicorn as the production server.
+3. Pushed the Docker image to a public repository on Docker Hub.
+4. Deployed the application on Render as a Web Service using the Docker Hub image URL.
